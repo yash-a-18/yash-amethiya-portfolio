@@ -96,14 +96,15 @@ export const experiences = [
             'Integrated a Patient Tracker system and backend server directly within the VS Code extension, improving accessibility for healthcare professionals.',
             'Worked with Scala.js for frontend components and ensured seamless integration with the backend services.',
             'Building an end-user mode of the extension for clinicians, with a patient list that redraws treatment diagrams on patient switch and theme-aware patient tracker views.',
-            'Rebuilding the treatment workflow diagrams with D3, adding zoom and fit, a legend, tooltips, replay and recording controls.'
+            'Rebuilding the treatment workflow diagrams with D3, adding zoom and fit, a legend, tooltips, replay and recording controls.',
+            'Co-authored a paper on the Aurora Constellations DSL and its CAD-style approach to care plans, accepted as a poster at the W3PHIAI-27 workshop at AAAI-27.'
         ]
     },
     {
         image: YorkU,
         alt: 'York University',
         category: 'teaching',
-        title: 'Marker/Grader',
+        title: 'Teaching Assistant (Marker/Grader)',
         company: 'School of Health Policy and Management, York University',
         date: 'September 2026 - Present',
         gained_skills: [
@@ -112,7 +113,8 @@ export const experiences = [
             'Teaching Support'
         ],
         job: [
-            'Marker for HLST 2040 A - Introduction to Health Informatics, a course of approximately 70 students.',
+            'Fall 2026: Marker for HLST 2040 A - Introduction to Health Informatics, a course of approximately 70 students.',
+            'Winter 2027: Reappointed as Teaching Assistant (Marker/Grader) for HLST 2040 - Introduction to Health Informatics.',
             'Mark assignments and exams and provide written feedback to students.'
         ]
     },

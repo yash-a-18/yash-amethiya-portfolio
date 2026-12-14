@@ -5,6 +5,16 @@ export const publications = [
     {
         image: springer,
         alt: 'Springer',
+        title: 'Rethinking the Representational and Design Space of EHRs towards Computer-Aided Design: A Pathway for Healthcare to Join the Design Disciplines',
+        authors: 'Arnold Kim, Yash Amethiya, Sarthak Kaushik, Bogdan Parvu, Sabah Mohammed, Jinan Fiaidhi, Laila Ikki',
+        publisher: 'Springer',
+        journal: 'Studies in Computational Intelligence (SCI), W3PHIAI-27 Workshop at the 41st AAAI Conference on Artificial Intelligence (AAAI-27)',
+        date: '2027',
+        status: 'Accepted, to appear'
+    },
+    {
+        image: springer,
+        alt: 'Springer',
         title: 'Automatic Table Detection and Tabular Data Extraction from Scanned Documents',
         authors: 'Yash Amethiya & Garima Bajwa',
         publisher: 'Springer',
